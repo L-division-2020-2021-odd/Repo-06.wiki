@@ -42,6 +42,9 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture2.PNG
 
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture4.PNG
 
+# 4.Sub system wise BOM
+
+
 
 
 
