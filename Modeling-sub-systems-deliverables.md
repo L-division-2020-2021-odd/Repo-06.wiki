@@ -3,6 +3,9 @@
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0010%5B1%5D.jpg
 ### Frets part 3d model
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0011%5B1%5D.jpg
+### Strings part 3d model
+
 
 
 
