@@ -8,4 +8,10 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA000
 
 # Circuit diagram
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture1.PNG
+
+# Bill of materials
+
+
+
 
