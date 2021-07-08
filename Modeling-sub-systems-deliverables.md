@@ -1,4 +1,4 @@
-# # 1.Subsystems of 3d modeling
+# # # 1.Subsystems of 3d modeling
 
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0010%5B1%5D.jpg
 ### Frets part 3d model
@@ -20,6 +20,9 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA001
 
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0014%5B1%5D.jpg
 ### SERVO MOTOR
+
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0015%5B1%5D.jpg
+### GUITAR
 
 
 
