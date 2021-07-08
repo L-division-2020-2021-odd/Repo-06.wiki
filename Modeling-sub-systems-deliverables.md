@@ -24,6 +24,10 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA001
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0015%5B1%5D.jpg
 ### GUITAR
 
+# 2. sub system wise Flow chart
+
+
+
 
 
 
