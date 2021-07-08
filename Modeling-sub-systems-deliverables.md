@@ -50,6 +50,9 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA000
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0005%5B1%5D.jpg
 ### User interaction process BOM
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0006.jpg
+### play tune BOM
+
 
 
 
