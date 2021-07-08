@@ -32,6 +32,11 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA000
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0001%5B1%5D.jpg
 ### user interaction subsystem flow chart
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0002%5B1%5D.jpg
+### play tune subsystem flowchart
+
+# Sub system wise circuit diagram
+
 
 
 
