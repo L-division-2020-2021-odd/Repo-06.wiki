@@ -38,8 +38,9 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA000
 # Sub system wise circuit diagram
 
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture2.PNG
-display function
+### display function
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture4.PNG
 
 
 
