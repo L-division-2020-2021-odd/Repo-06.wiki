@@ -43,6 +43,8 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture2.PNG
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture4.PNG
 
 # 4.Sub system wise BOM
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0004%5B1%5D.jpg
+### Indication process BOM
 
 
 
