@@ -9,6 +9,9 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA001
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0012%5B1%5D.jpg
 ### F bridge
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0017%5B1%5D.jpg
+### S bridge
+
 
 
 
