@@ -14,6 +14,8 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/Capture1.PNG
 
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0007%5B1%5D.jpg
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0008%5B1%5D.jpg
+
 
 
 
