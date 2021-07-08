@@ -4,3 +4,8 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA001
 
 # FLOW chart
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0003%5B1%5D.jpg
+
+# Circuit diagram
+
+
