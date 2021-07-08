@@ -15,6 +15,9 @@ https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA001
 https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0016%5B1%5D.jpg
 ### FRETS 3d model
 
+https://github.com/L-division-2020-2021-odd/Repo-06/blob/main/IMG-20210708-WA0013%5B1%5D.jpg
+### S BRIDGE
+
 
 
 
