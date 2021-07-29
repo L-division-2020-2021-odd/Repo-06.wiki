@@ -1,7 +1,7 @@
 # STUDENT DETAILS
 
 |SI.NO| STUDENT NAME| STUDENT USN| CONTACT NUMBER|
-|:------:|:---------:|:--------:|
+|:------:|:---------:|:--------:|:----------:|
 |1|Nekkanti saikeertana|01FE20bcs141|7483030938|
 |2|DHANUSH|01FE20bcs034|7676595152|
 |3|SHAMBU|01FE20BEE084|7204638156|
